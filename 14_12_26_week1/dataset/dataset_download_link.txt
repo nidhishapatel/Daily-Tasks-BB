@@ -1,0 +1,3 @@
+Data set download link : git not push that much big dataset 
+
+https://www.kaggle.com/datasets/mohamedmustafa/real-life-violence-situations-dataset
