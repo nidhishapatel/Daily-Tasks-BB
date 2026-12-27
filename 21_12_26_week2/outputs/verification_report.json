@@ -1,0 +1,65 @@
+{
+  "status": "PASSED",
+  "videos_processed": 60,
+  "frames_extracted": 3295,
+  "clips_extracted": 610,
+  "target_fps": 5.0,
+  "frames_per_clip": 10,
+  "mean_interval_error_sec": 0.002138,
+  "max_interval_error_sec": 0.072728,
+  "exported_sample_tensors": [
+    {
+      "clip_sample_id": "rlvd_NV_184_c000",
+      "camera_id": "rlvd_NV_184",
+      "split": "test",
+      "event_label": "normal",
+      "shape": [
+        10,
+        224,
+        224,
+        3
+      ],
+      "timestamps_sec": [
+        0.0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.4,
+        1.6,
+        1.8
+      ],
+      "resize": "224x224_INTER_AREA",
+      "lighting": "clahe_lab"
+    },
+    {
+      "clip_sample_id": "rlvd_V_262_c000",
+      "camera_id": "rlvd_V_262",
+      "split": "test",
+      "event_label": "violence",
+      "shape": [
+        10,
+        224,
+        224,
+        3
+      ],
+      "timestamps_sec": [
+        0.0,
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.4,
+        1.6,
+        1.8
+      ],
+      "resize": "224x224_INTER_AREA",
+      "lighting": "clahe_lab"
+    }
+  ],
+  "errors": []
+}
