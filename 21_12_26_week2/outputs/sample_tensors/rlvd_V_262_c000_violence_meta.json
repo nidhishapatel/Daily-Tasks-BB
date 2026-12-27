@@ -1,0 +1,26 @@
+{
+  "clip_sample_id": "rlvd_V_262_c000",
+  "camera_id": "rlvd_V_262",
+  "split": "test",
+  "event_label": "violence",
+  "shape": [
+    10,
+    224,
+    224,
+    3
+  ],
+  "timestamps_sec": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.4,
+    1.6,
+    1.8
+  ],
+  "resize": "224x224_INTER_AREA",
+  "lighting": "clahe_lab"
+}
