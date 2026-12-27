@@ -1,0 +1,6 @@
+lighting_method,n_frames_tested,luma_mean,luma_std_contrast,dynamic_range_p95_p5,clip_rate_pct,entropy_bits,temporal_luma_jitter,latency_ms_per_frame
+raw,567,0.3552,0.2144,0.6603,10.36,5.023,0.01021,0.115
+hist_eq_ycrcb,567,0.469,0.2912,0.8788,11.33,5.487,0.00406,0.292
+clahe_lab,567,0.4077,0.2424,0.7491,9.28,5.355,0.00941,1.157
+auto_gamma,567,0.4403,0.227,0.6956,6.26,5.107,0.00398,1.817
+zscore,567,0.4988,0.1895,0.5989,1.06,4.915,0.00024,2.389
